@@ -125,7 +125,7 @@ An end-to-end system combining **Advanced RAG, multi-agent orchestration, evalua
 
 <br>
 
-🔗 **[Explore AgentForge →](YOUR_AGENTFORGE_URL)**
+🔗 **[Explore AgentForge →](https://github.com/AhmedWalidbou/AgentForge)**
 
 ---
 
@@ -159,7 +159,7 @@ The project also compares a **LSTM Autoencoder** against an **Isolation Forest**
 
 <br>
 
-🔗 **[Explore GarageMind →](YOUR_GARAGEMIND_URL)**
+🔗 **[Explore GarageMind →](github.com/AhmedWalidbou/GarageMind)**
 
 ---
 
@@ -193,7 +193,7 @@ The project also investigates model limitations such as:
 
 <br>
 
-🔗 **[Explore FinSentinel →](YOUR_FINSENTINEL_URL)**
+🔗 **[Explore FinSentinel →](https://github.com/AhmedWalidbou/FinSentinel)**
 
 ---
 
@@ -222,7 +222,7 @@ The goal is to explore how RAG systems can remain reliable when sources evolve a
 
 <br>
 
-🔗 **[Explore TempoRAG →](YOUR_TEMPORAG_URL)**
+🔗 **[Explore TempoRAG →](https://github.com/AhmedWalidbou/TempoRAG)**
 
 ---
 
@@ -240,7 +240,7 @@ A project from my Master's coursework exploring deep learning for image understa
 
 <br>
 
-🔗 **[Explore Project →](YOUR_PANOPTIC_URL)**
+🔗 **[Explore Project →](https://github.com/AhmedWalidbou/panoptic-segmentation)**
 
 ---
 
