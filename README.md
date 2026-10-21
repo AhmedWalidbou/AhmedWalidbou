@@ -159,7 +159,7 @@ The project also compares a **LSTM Autoencoder** against an **Isolation Forest**
 
 <br>
 
-🔗 **[Explore GarageMind →](github.com/AhmedWalidbou/GarageMind)**
+🔗 **[Explore GarageMind →](https://github.com/AhmedWalidbou/GarageMind)**
 
 ---
 
