@@ -1,52 +1,66 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Ahmed Walid Bouanzoul. LLM systems, retrieval and agents. Intelligent Systems, Sorbonne Université.">
+# Hi, I'm Ahmed 👋
 
-[LinkedIn](https://www.linkedin.com/in/ahmed-walid-bouanzoul-25648328b/) &nbsp;&nbsp;&nbsp; [Email](mailto:Ahmed.walid.bouanzoul@gmail.com) &nbsp;&nbsp;&nbsp; [Hugging Face](https://huggingface.co/Walid692)
+### Agentic AI Engineer · LLMs · RAG · Evaluation
+
+**M2 Systèmes Intelligents @ Sorbonne Université · Paris**
+
+<a href="https://www.linkedin.com/in/ahmed-walid-bouanzoul-25648328b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:Ahmed.walid.bouanzoul@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://huggingface.co/Walid692"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
+
+> **Building, evaluating and deploying reliable AI systems — beyond the prompt.**
 
 </div>
 
-I build LLM systems and measure where they break. I came to AI from electronics and automation, and kept the habit of testing a system before trusting it.
+---
 
-## Selected work
+## About Me
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/AhmedWalidbou/GarageMind"><img src="assets/garagemind.svg" width="100%" alt="14 of 15 scenarios with the right tools"></a>
-<br><br>
-<b><a href="https://github.com/AhmedWalidbou/GarageMind">GarageMind</a></b><br>
-Vehicle diagnostic agent that reads CAN bus data and fault codes, then cites the repair cases it used.
-<br>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/AhmedWalidbou/FinSentinel"><img src="assets/finsentinel.svg" width="100%" alt="Drift caught at 1.39, alert set at 0.25"></a>
-<br><br>
-<b><a href="https://github.com/AhmedWalidbou/FinSentinel">FinSentinel</a></b><br>
-French financial sentiment model with live monitoring, which exposed a class the model never predicted.
-<br>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/AhmedWalidbou/AgentForge"><img src="assets/agentforge.svg" width="100%" alt="Reader, analyst and critic agents. Weak answers go back to the analyst."></a>
-<br><br>
-<b><a href="https://github.com/AhmedWalidbou/AgentForge">AgentForge</a></b><br>
-Three agents that answer questions on legal, financial and technical documents, plus a published Mistral 7B fine-tune.
-<br>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/AhmedWalidbou/TempoRAG"><img src="assets/temporag.svg" width="100%" alt="122 dated events, 114 links between them"></a>
-<br><br>
-<b><a href="https://github.com/AhmedWalidbou/TempoRAG">TempoRAG</a></b><br>
-Retrieval for news that changes over time. It dates each fact and flags the ones that contradict each other.
-<br>
-</td>
-</tr>
-</table>
+I build **agentic LLM systems**: agents that choose their tools, ground their answers in retrieved evidence, and are evaluated before anyone relies on them.
 
-## Tools I use
+With a background in **electronics and automation**, I approach AI like any engineered system: measure it, validate it, understand its failure modes, then ship it.
 
-**LLM** &nbsp; LangGraph, Qdrant, Hugging Face, QLoRA<br>
-**ML** &nbsp; Python, PyTorch, scikit-learn<br>
-**Production** &nbsp; FastAPI, Docker, MLflow, Prometheus, Grafana
+---
+
+## Featured Projects
+
+### 🚗 [GarageMind](https://github.com/AhmedWalidbou/GarageMind) — Agentic vehicle diagnostic copilot
+
+`Question → ReAct Agent → Retrieval · DTC · VIN · CAN tools → Cited diagnosis`
+
+- **93%** exact tool selection, **0** hallucinated citations, **3/3** trap questions declined, on 15 scenarios written before the agent
+- Benchmarked an LSTM autoencoder against Isolation Forest for CAN-bus anomalies, and the simpler model won
+
+### 🤖 [AgentForge](https://github.com/AhmedWalidbou/AgentForge) — Multi-agent RAG system
+
+`Reader → Analyst → Critic → Retry if score < 0.7`
+
+- **LangGraph** orchestration with an LLM-as-Judge critic and a RAG strategy that adapts to retrieval confidence
+- **Mistral 7B** fine-tuned with QLoRA and published on Hugging Face
+
+### 📈 [FinSentinel](https://github.com/AhmedWalidbou/FinSentinel) — Financial NLP with production monitoring
+
+`CamemBERT → FastAPI → Docker → Prometheus → Grafana`
+
+- **0.776** weighted F1 on French financial sentiment, with live drift detection (PSI)
+- Monitoring exposed a majority-class bias that the accuracy score was hiding
+
+### 🕒 [TempoRAG](https://github.com/AhmedWalidbou/TempoRAG) — RAG for knowledge that changes over time
+
+`RSS → Temporal parsing → Event graph → Agent → Contradiction detection`
+
+- **122** dated events linked by **114** temporal relations
+- Dedicated agent that compares events and reports contradictions
+
+---
+
+## Tech Stack
+
+| Area | Tools |
+|---|---|
+| **Agents & LLMs** | `LangGraph` `LangChain` `Qdrant` `Hugging Face` `QLoRA` `Mistral` |
+| **Machine Learning** | `PyTorch` `Transformers` `Scikit-learn` |
+| **Backend & MLOps** | `FastAPI` `Docker` `MLflow` `Prometheus` `Grafana` |
+| **Languages** | `Python` `SQL` `C/C++` `MATLAB` |
