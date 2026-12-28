@@ -31,7 +31,7 @@ With a background in **electronics and automation**, I approach AI like any engi
 `Question → ReAct Agent → Retrieval · DTC · VIN · CAN tools → Cited diagnosis`
 
 - **93%** exact tool selection, **0** hallucinated citations, **3/3** trap questions declined, on 15 scenarios written before the agent
-- Benchmarked an LSTM autoencoder against Isolation Forest for CAN-bus anomalies, and the simpler model won
+- Benchmarked an LSTM autoencoder against Isolation Forest for CAN-bus anomalies: the simpler model won on 3 of 4 attacks
 
 ### 🤖 [AgentForge](https://github.com/AhmedWalidbou/AgentForge) — Multi-agent RAG system
 
@@ -44,8 +44,8 @@ With a background in **electronics and automation**, I approach AI like any engi
 
 `CamemBERT → FastAPI → Docker → Prometheus → Grafana`
 
-- **0.776** weighted F1 on French financial sentiment, with live drift detection (PSI)
-- Monitoring exposed a majority-class bias that the accuracy score was hiding
+- **0.776** weighted F1 on financial news sentiment, with live drift detection (PSI)
+- Monitoring exposed a class the model never predicted, which the accuracy score was hiding
 
 ### 🕒 [TempoRAG](https://github.com/AhmedWalidbou/TempoRAG) — RAG for knowledge that changes over time
 
