@@ -19,10 +19,6 @@
 
 > **Building, evaluating and deploying reliable AI systems — beyond the prompt.**
 
-<br>
-
-🟢 **OPEN TO WORK · 6-MONTH PFE INTERNSHIP · FEB 2027**
-
 </div>
 
 ---
@@ -42,8 +38,6 @@ I like understanding what happens underneath — how information is retrieved, h
 My background in **electronics and automation (Licence EEA)** also shaped the way I approach AI:
 
 > **Measure it. Validate it. Understand its failure modes. Then ship it.**
-
-Currently looking for a **6-month end-of-studies internship (PFE)** starting **January/February 2027**, in **LLM Engineering, RAG, Agentic AI, Generative AI or AI Engineering**.
 
 ---
 
